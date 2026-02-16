@@ -1,0 +1,27 @@
+{
+  "agent_name": "SEO Optimization Agent",
+  "agent_id": "69932c700c25ec1b99bc2298",
+  "description": "Generates SEO-optimized product titles, meta descriptions, long-form product descriptions, image alt texts, and URL slugs based on product details and real-time keyword research using Perplexity built-in web search.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "seo_title": "string",
+    "meta_description": "string",
+    "product_description": "string",
+    "image_alt_texts": ["string"],
+    "url_slug": "string",
+    "primary_keywords": ["string"],
+    "seo_score": "number"
+  },
+  "example_response": {
+    "seo_title": "SEO-optimized product title (50-70 chars)",
+    "meta_description": "Compelling meta description (max 155 chars)",
+    "product_description": "Detailed long-form product description with HTML formatting",
+    "image_alt_texts": ["sample string"],
+    "url_slug": "SEO-friendly URL slug",
+    "primary_keywords": ["sample string"],
+    "seo_score": 0
+  },
+  "schema_file": "response_schemas/seo_optimization_agent.json"
+}

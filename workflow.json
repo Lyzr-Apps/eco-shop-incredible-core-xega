@@ -1,0 +1,39 @@
+{
+  "workflow_id": "seo_optimization_workflow",
+  "name": "SEO Optimization Workflow",
+  "description": "Generates SEO-optimized product content using Perplexity sonar-pro with built-in web search for real-time keyword research",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Product Details Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "seo_agent",
+      "type": "Agent",
+      "label": "SEO Optimization Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69932c700c25ec1b99bc2298",
+      "agent_name": "SEO Optimization Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "SEO Content Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "seo_agent"
+    },
+    {
+      "source": "seo_agent",
+      "target": "output_node"
+    }
+  ]
+}
